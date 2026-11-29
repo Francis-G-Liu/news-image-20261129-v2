@@ -1,8 +1,8 @@
 # World News — Sunday 29 November 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261129-blue)](https://make.fun/c/news-image-20261129)
-[![Prize pool](https://img.shields.io/badge/prize%20pool-%24100-green)](https://make.fun/c/news-image-20261129)
-[![Deadline](https://img.shields.io/badge/deadline-2026--12--01%2008%3A00%20UTC-orange)](https://make.fun/c/news-image-20261129)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Francis-G-Liu/news-image-20261129-v2/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Francis-G-Liu/news-image-20261129-v2/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 One image that sums up the world's news of **Sunday 29 November 2026**,
 built as a newspaper front page: Spain's snap election as the lead story,
